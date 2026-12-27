@@ -15,7 +15,7 @@ public class Hotel {
             throw new IllegalArgumentException("Room cannot be null");
         }
         if (count >= rooms.length) {
-            return false; // массив полон
+            return false;
         }
         rooms[count] = room;
         count++;
@@ -33,7 +33,7 @@ public class Hotel {
                 return true;
             }
         }
-        return false; // не нашли
+        return false;
     }
 
     public HotelRoom findById(int id) {

@@ -3,7 +3,7 @@ public class Main {
         Hotel hotel = new Hotel(5);
 
         HotelRoom r1 = new HotelRoom("Single", 120.0);
-        HotelRoom r2 = new HotelRoom("Double"); // цена 100.0 по умолчанию
+        HotelRoom r2 = new HotelRoom("Double");
         HotelRoom r3 = new HotelRoom("Suite", 300.0);
 
         hotel.add(r1);
